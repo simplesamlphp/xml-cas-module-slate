@@ -185,11 +185,11 @@ final class AttributesTest extends TestCase
     public function testFromXMLWithOnlyExtensionAttributes(): void
     {
         $xml = <<<XML
-<cas:attributes xmlns:cas="http://www.yale.edu/tp/cas" xmlns:slate="http://technolutions.com/slate">
+<cas:attributes xmlns:cas="http://www.yale.edu/tp/cas">
   <cas:firstname>Example</cas:firstname>
   <cas:lastname>User</cas:lastname>
   <cas:email>example-user@technolutions.com</cas:email>
-  <slate:custom>customAttribute</slate:custom>
+  <slate:custom xmlns:slate="http://technolutions.com/slate">customAttribute</slate:custom>
 </cas:attributes>
 XML;
 
