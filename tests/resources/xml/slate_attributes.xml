@@ -1,4 +1,4 @@
-<cas:attributes xmlns:cas="http://www.yale.edu/tp/cas" xmlns:slate="http://technolutions.com/slate">
+<cas:attributes xmlns:cas="http://www.yale.edu/tp/cas">
   <cas:authenticationDate>2015-11-12T09:30:10Z</cas:authenticationDate>
   <cas:longTermAuthenticationRequestTokenUsed>true</cas:longTermAuthenticationRequestTokenUsed>
   <cas:isFromNewLogin>true</cas:isFromNewLogin>
@@ -6,5 +6,5 @@
   <cas:lastname>User</cas:lastname>
   <cas:email>example-user@technolutions.com</cas:email>
   <cas:myAttribute>myValue</cas:myAttribute>
-  <slate:custom>customAttribute</slate:custom>
+  <slate:custom xmlns:slate="http://technolutions.com/slate">customAttribute</slate:custom>
 </cas:attributes>
