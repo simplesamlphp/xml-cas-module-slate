@@ -1,8 +1,8 @@
-<cas:authenticationSuccess xmlns:cas="http://www.yale.edu/tp/cas" xmlns:slate="http://technolutions.com/slate">
+<cas:authenticationSuccess xmlns:cas="http://www.yale.edu/tp/cas">
   <cas:user>example-user@technolutions.com</cas:user>
-  <slate:person>345d2e1b-65de-419c-96ce-e1866d4c57cd</slate:person>
-  <slate:round>Regular Decision</slate:round>
-  <slate:ref>774482874</slate:ref>
+  <slate:person xmlns:slate="http://technolutions.com/slate">345d2e1b-65de-419c-96ce-e1866d4c57cd</slate:person>
+  <slate:round xmlns:slate="http://technolutions.com/slate">Regular Decision</slate:round>
+  <slate:ref xmlns:slate="http://technolutions.com/slate">774482874</slate:ref>
   <cas:attributes>
     <cas:authenticationDate>2015-11-12T09:30:10Z</cas:authenticationDate>
     <cas:longTermAuthenticationRequestTokenUsed>true</cas:longTermAuthenticationRequestTokenUsed>
@@ -10,7 +10,7 @@
     <cas:firstname>Example</cas:firstname>
     <cas:lastname>User</cas:lastname>
     <cas:email>example-user@technolutions.com</cas:email>
-    <slate:custom>customAttribute</slate:custom>
+    <slate:custom xmlns:slate="http://technolutions.com/slate">customAttribute</slate:custom>
   </cas:attributes>
   <cas:proxyGrantingTicket>PGTIOU-84678-8a9d...</cas:proxyGrantingTicket>
   <cas:proxies>
